@@ -1,0 +1,18 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ababab;
+    text-align: center;
+}
+
+h1 {
+    color: #3498db;
+    margin-top: 50px;
+}
+nav{
+    display: flex;
+    gap:15px;
+}
+nav a{
+    text-decoration: none;
+}
+
